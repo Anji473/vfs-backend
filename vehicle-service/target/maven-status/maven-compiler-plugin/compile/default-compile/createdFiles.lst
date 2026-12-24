@@ -1,0 +1,5 @@
+com\vfs\vehicle\VehicleRepository.class
+com\vfs\vehicle\VehicleController.class
+com\vfs\vehicle\VehicleServiceApplication.class
+com\vfs\vehicle\SecurityConfig.class
+com\vfs\vehicle\Vehicle.class

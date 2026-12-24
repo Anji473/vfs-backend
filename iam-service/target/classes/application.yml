@@ -1,0 +1,20 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: iam-service
+  datasource:
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:3306/vfs_iam?createDatabaseIfNotExist=true
+    username: ${MYSQL_USER:root}
+    password: ${MYSQL_PASSWORD:root}
+  jpa:
+    hibernate:
+      ddl-auto: update # demo only; use Flyway migrations in production
+    open-in-view: false
+security:
+  jwt-secret: ${JWT_SECRET:change-this-development-only-secret-minimum-32-chars}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URL:http://localhost:8761/eureka/}

@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS vfs_iam;
+CREATE DATABASE IF NOT EXISTS vfs_customer_kyc;
+CREATE DATABASE IF NOT EXISTS vfs_dealer;
+CREATE DATABASE IF NOT EXISTS vfs_vehicle;
+CREATE DATABASE IF NOT EXISTS vfs_loan;
+CREATE USER IF NOT EXISTS 'vfs'@'%' IDENTIFIED BY 'vfsdev';
+GRANT ALL PRIVILEGES ON vfs_iam.* TO 'vfs'@'%';
+GRANT ALL PRIVILEGES ON vfs_customer_kyc.* TO 'vfs'@'%';
+GRANT ALL PRIVILEGES ON vfs_dealer.* TO 'vfs'@'%';
+GRANT ALL PRIVILEGES ON vfs_vehicle.* TO 'vfs'@'%';
+GRANT ALL PRIVILEGES ON vfs_loan.* TO 'vfs'@'%';

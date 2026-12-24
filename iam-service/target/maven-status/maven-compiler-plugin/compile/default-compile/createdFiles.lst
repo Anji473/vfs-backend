@@ -1,0 +1,6 @@
+com\vfs\iam\SecurityConfig.class
+com\vfs\iam\IamServiceApplication.class
+com\vfs\iam\AuthController.class
+com\vfs\iam\AuthController$Credentials.class
+com\vfs\iam\UserRepository.class
+com\vfs\iam\User.class

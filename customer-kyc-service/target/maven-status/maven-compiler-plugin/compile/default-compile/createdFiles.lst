@@ -1,0 +1,5 @@
+com\vfs\customerkyc\SecurityConfig.class
+com\vfs\customerkyc\CustomerKycServiceApplication.class
+com\vfs\customerkyc\Customer.class
+com\vfs\customerkyc\CustomerController.class
+com\vfs\customerkyc\CustomerRepository.class

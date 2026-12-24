@@ -1,0 +1,9 @@
+com\vfs\loan\LoanServiceApplication.class
+com\vfs\loan\SecurityConfig.class
+com\vfs\loan\LoanController$CreateLoan.class
+com\vfs\loan\Loan.class
+com\vfs\loan\FeignSecurity.class
+com\vfs\loan\LoanRepository.class
+com\vfs\loan\VehicleClient.class
+com\vfs\loan\LoanController.class
+com\vfs\loan\VehicleClient$VehicleDto.class

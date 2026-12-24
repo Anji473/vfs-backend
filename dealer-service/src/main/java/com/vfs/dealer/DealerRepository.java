@@ -1,0 +1,1 @@
+package com.vfs.dealer;import org.springframework.data.jpa.repository.JpaRepository;interface DealerRepository extends JpaRepository<Dealer,Long>{}
